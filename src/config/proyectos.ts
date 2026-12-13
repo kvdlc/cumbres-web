@@ -546,7 +546,7 @@ export const PROYECTOS: Record<string, Proyecto> = {
     slug: 'cumbres',
     nombre: 'Cumbres Residencial',
     // El dominio público incluye "www"; `resolverSlug` normaliza ambos.
-    dominio: 'www.cumbres.ec',
+    dominio: 'cumbres.blis-corp.com',
     titulo: 'Cumbres Residencial · Proyecto entregado en Latacunga',
     descripcion:
       'Cumbres Residencial es una urbanización de 31 lotes en Laigua, Latacunga, Cotopaxi. Se entregó completa y hoy está 100 % vendida: lotes de 300 a 632 m², áreas verdes con juegos infantiles, camineras y entorno natural de montaña.',
@@ -574,7 +574,7 @@ export const PROYECTOS: Record<string, Proyecto> = {
       imagen: `${IMG_CUMBRES}/og.jpg`,
     },
     estatus: 'Proyecto entregado · 100 % vendido',
-    web: 'https://www.cumbres.ec',
+    web: 'https://cumbres.blis-corp.com',
     telefonoMostrar: '+593 98 3326 533',
     telefonoLlamadas: '593983326533',
     email: 'kevinvaldez@cumbres.ec',

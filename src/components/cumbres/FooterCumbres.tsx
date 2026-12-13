@@ -142,7 +142,7 @@ export function FooterCumbres() {
               rel="noopener noreferrer"
               className="transition-colors hover:text-white/70"
             >
-              www.cumbres.ec
+              cumbres.blis-corp.com
             </a>
           </p>
         </div>
