@@ -1,0 +1,18 @@
+{
+  "name": "Cumbres Residencial",
+  "short_name": "Cumbres",
+  "description": "Proyecto entregado y 100 % vendido: 31 lotes de 300 a 632 m² en Laigua, Latacunga, Cotopaxi.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "es",
+  "dir": "ltr",
+  "background_color": "#F7F6F2",
+  "theme_color": "#33A0B8",
+  "icons": [
+    { "src": "/img/cumbres/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/img/cumbres/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/img/cumbres/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
