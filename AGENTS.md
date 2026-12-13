@@ -41,7 +41,7 @@ Node >= 20.19. La instancia se construye con `VITE_PROYECTO=cumbres` (`.env` loc
 | `src/routes/__root.tsx` | Navbar/footer por proyecto, SEO, tokens y JSON-LD `Residence` para Cumbres. |
 | `src/routes/politica-de-privacidad.tsx` | Política LOPDP adaptada al archivo y al próximo proyecto. |
 | `public/img/cumbres/` | Logos, aérea, recortes, render, topografía, folder y OG. |
-| `public/manifest.webmanifest`, `sitemap.xml`, `robots.txt`, `sw.js` | Metadatos de la instancia `cumbres.ec`. |
+| `public/manifest.webmanifest`, `sitemap.xml`, `robots.txt`, `sw.js` | Metadatos de la instancia `cumbres.blis-corp.com`. |
 | `capturas/` | Capturas de la home desktop/móvil y de cada sección. |
 
 ## Datos del proyecto
@@ -50,8 +50,8 @@ Node >= 20.19. La instancia se construye con `VITE_PROYECTO=cumbres` (`.env` loc
 - Lista histórica: **$756.901** de precio de lista y **$649.355** con descuento.
 - **100 % vendido**: los 31 lotes figuran como `Vendido`.
 - Amenidades: **área verde con juegos infantiles**, **camineras** y **entorno natural de montaña**.
-- Contacto: **Kevin Valdez · Asesor Comercial · +593 98 3326 533 · kevinvaldez@cumbres.ec ·
-  www.cumbres.ec**.
+- Contacto: **Kevin Valdez · Asesor Comercial · +593 98 3326 533 · kevinvaldez@blis-corp.com ·
+  cumbres.blis-corp.com**.
 
 La tabla de `src/data/cumbres.ts` es la única fuente de áreas y precios. Si se corrige un dato, se
 actualiza esa fila y los totales, la tabla, el masterplan y los tests se recalculan/validan solos.
@@ -101,12 +101,12 @@ Contacto (próximo proyecto) → Footer`.
 ## SEO y estáticos
 
 - Título: `Cumbres Residencial · Proyecto entregado en Latacunga`.
-- Canonical: `https://www.cumbres.ec` (config `dominio: 'www.cumbres.ec'`).
+- Canonical: `https://cumbres.blis-corp.com` (config `dominio: 'cumbres.blis-corp.com'`).
 - OG/Twitter con `public/img/cumbres/og.jpg` (1200 × 630).
 - JSON-LD `Residence` con dirección (Laigua, Latacunga, Cotopaxi, EC), geo, teléfono, email,
   amenidades y `FAQPage`; **sin `offers`** porque está vendido.
 - `manifest.webmanifest` con tema `#33A0B8`, fondo `#F7F6F2` e iconos de Cumbres.
-- `sitemap.xml` solo con `/`; `robots.txt` apunta a `https://www.cumbres.ec/sitemap.xml`.
+- `sitemap.xml` solo con `/`; `robots.txt` apunta a `https://cumbres.blis-corp.com/sitemap.xml`.
 - `sw.js` usa la caché `cumbres-1` y precarga los iconos y la aérea del hero.
 
 ## Leads

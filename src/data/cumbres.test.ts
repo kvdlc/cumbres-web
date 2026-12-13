@@ -96,8 +96,8 @@ describe('configuración de la instancia Cumbres', () => {
   const proyecto = PROYECTOS.cumbres
 
   it('resuelve el dominio con y sin www', () => {
-    expect(resolverSlug('cumbres.ec')).toBe('cumbres')
-    expect(resolverSlug('www.cumbres.ec')).toBe('cumbres')
+    expect(resolverSlug('cumbres.blis-corp.com')).toBe('cumbres')
+    expect(resolverSlug('www.cumbres.blis-corp.com')).toBe('cumbres')
   })
 
   it('usa la marca, el estado y el contacto exactos', () => {
@@ -108,7 +108,7 @@ describe('configuración de la instancia Cumbres', () => {
     expect(proyecto.colores).toEqual({ primario: '#33A0B8', secundario: '#7C58B7' })
     expect(proyecto.telefonoWa).toBe('593983326533')
     expect(proyecto.telefonoMostrar).toBe('+593 98 3326 533')
-    expect(proyecto.email).toBe('kevinvaldez@cumbres.ec')
+    expect(proyecto.email).toBe('kevinvaldez@blis-corp.com')
     expect(proyecto.asesora?.nombre).toBe('Kevin Valdez')
   })
 

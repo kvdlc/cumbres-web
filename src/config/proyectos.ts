@@ -570,14 +570,14 @@ export const PROYECTOS: Record<string, Proyecto> = {
       descripcion:
         '31 lotes de 300 a 632 m² en Laigua, Latacunga. Proyecto entregado y 100 % vendido, con áreas verdes con juegos infantiles y entorno de montaña.',
       keywords:
-        'cumbres residencial, laigua latacunga, lotes latacunga, urbanización cotopaxi, proyecto entregado, bienes raíces cotopaxi, cumbres.ec',
+        'cumbres residencial, laigua latacunga, lotes latacunga, urbanización cotopaxi, proyecto entregado, bienes raíces cotopaxi',
       imagen: `${IMG_CUMBRES}/og.jpg`,
     },
     estatus: 'Proyecto entregado · 100 % vendido',
     web: 'https://cumbres.blis-corp.com',
     telefonoMostrar: '+593 98 3326 533',
     telefonoLlamadas: '593983326533',
-    email: 'kevinvaldez@cumbres.ec',
+    email: 'kevinvaldez@blis-corp.com',
     asesora: {
       nombre: 'Kevin Valdez',
       cargo: 'Asesor Comercial',
@@ -708,7 +708,7 @@ export const PROYECTOS: Record<string, Proyecto> = {
       },
       {
         q: '¿Cómo puedo contactar al equipo comercial?',
-        a: 'Con Kevin Valdez, Asesor Comercial, por WhatsApp al +593 98 3326 533 o al correo kevinvaldez@cumbres.ec.',
+        a: 'Con Kevin Valdez, Asesor Comercial, por WhatsApp al +593 98 3326 533 o al correo kevinvaldez@blis-corp.com.',
       },
     ],
 
